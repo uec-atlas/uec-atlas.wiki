@@ -1,5 +1,5 @@
 # JSON-LDとは
-[JSON for Linked Data](https://json-ld.org/)とは、JSONを利用したLinked Dataの表現形式です。
+JSON-LD([JSON for Linked Data](https://json-ld.org/))とは、JSONを利用したLinked Dataの表現形式です。
 
 特有のフィールドが構造の定義に利用される以外は、通常のJSON形式としてパース可能です。
 
